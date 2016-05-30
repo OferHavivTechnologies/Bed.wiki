@@ -34,7 +34,7 @@ create baseline to the existing DIN5
 <img src="https://github.com/oferhaviv/Bed/raw/master/img/stage03.3_1.jpg" alt="DIN5" height="341" width="256">
 
 ### Stage 4 - replace Arduino Uno with WeMos D1/ESP/... other WiFi technology
-**Blynk???**
+[**Blynk???**](https://github.com/oferhaviv/Bed/wiki/Testing-Blynk)
 
 <img src="https://github.com/oferhaviv/Bed/raw/master/img/stage4_blynk_app.jpg" alt="DIN5" height="445" width="250">
 
