@@ -7,7 +7,7 @@
 * use relay pack with Arduino
 * breadboard as remote control
 
-##### Stage 2.2 - Replace the remote control with IR technology and use TV _cabels_ remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
+##### Stage 2.2 - IR remote control using TV _cabels_ remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
 * use IR receiver using [IRLib.h](https://github.com/z3t0/Arduino-IRremote)
 * learn the remote control and arduino to work together and define buttons
 
