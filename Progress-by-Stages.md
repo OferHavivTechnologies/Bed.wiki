@@ -13,10 +13,13 @@ _sort-off remote control_
 <img src="https://github.com/oferhaviv/Bed/raw/master/img/stage02.1_2.jpg" alt="remote" height="341" width="256">
 ##### Stage 2.2 - IR remote control using TV _cabels_ remote control 
 Test the IR
-<video src="https://github.com/oferhaviv/Bed/raw/master/video/stage02.2_1.mp4" width="320" height="200" controls preload></video>
+
+[![Test the IR](https://github.com/oferhaviv/Bed/raw/master/img/stage02.2_1.mp4.jpg)](https://github.com/oferhaviv/Bed/raw/master/video/stage02.2_1.mp4)
 
 using IR on the bed
-<video src="https://github.com/oferhaviv/Bed/raw/master/video/stage02.2_2.mp4" width="320" height="200" controls preload></video>
+
+[![using IR on the bed](https://github.com/oferhaviv/Bed/raw/master/img/stage02.2_2.mp4.jpg)](https://github.com/oferhaviv/Bed/raw/master/video/stage02.2_2.mp4)
+
 
 ### Stage 3 - Transistors, 2 beds support and boxing
 
@@ -32,6 +35,7 @@ create baseline to the existing DIN5
 
 ### Stage 4 - replace Arduino Uno with WeMos D1/ESP/... other WiFi technology
 **Blynk???**
+
 <img src="https://github.com/oferhaviv/Bed/raw/master/img/stage4_blynk_app.jpg" alt="DIN5" height="341" width="256">
 
 ### Stage 5 - attach accelerometer and switch (magnetic/reed/micro) 
