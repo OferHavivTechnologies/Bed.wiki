@@ -36,6 +36,6 @@ create baseline to the existing DIN5
 ### Stage 4 - replace Arduino Uno with WeMos D1/ESP/... other WiFi technology
 **Blynk???**
 
-<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage4_blynk_app.jpg" alt="DIN5" height="341" width="256">
+<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage4_blynk_app.jpg" alt="DIN5" height="445" width="250">
 
 ### Stage 5 - attach accelerometer and switch (magnetic/reed/micro) 
