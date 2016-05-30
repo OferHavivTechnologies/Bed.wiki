@@ -3,17 +3,17 @@
 * Learn the bed and build this master plan
 
 ### Stage 2 - Build Ardunio solution with remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
-##### Stage 2.1 - Connect Arduino with relays and create a sort-of remote control
+##### Stage 2.1 - Connect Arduino with relays and create a sort-of remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
 * use relay pack with Arduino
 * breadboard as remote control
 
-##### Stage 2.2 - Replace the remote control with IR technology and use TV _cabels_ remote control 
-* use IR receiver //add lib link here
+##### Stage 2.2 - Replace the remote control with IR technology and use TV _cabels_ remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
+* use IR receiver using [IRLib.h](https://github.com/z3t0/Arduino-IRremote)
 * learn the remote control and arduino to work together and define buttons
 
 ### Stage 3 - Transistors, 2 beds support and boxing<img src="https://github.com/oferhaviv/Bed/raw/master/img/finger-left.png" width="36">
 ##### Stage 3.1 - Replace relays technology with transistors keeping the IR ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
-* build NPN solution with breadboard
+* build NPN solution with breadboard see [Transistor learning Sample in 123D Circuit](https://123d.circuits.io/circuits/1652744-transistor-learning)
 * update the code
 
 ##### Stage 3.2 - enable 2 beds support using relays model <img src="https://github.com/oferhaviv/Bed/raw/master/img/Work-in-Progress.jpg" width="36">
