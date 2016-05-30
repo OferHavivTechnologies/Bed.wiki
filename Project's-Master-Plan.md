@@ -4,7 +4,7 @@
 
 ### Stage 2 - Build Ardunio solution with remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
 ##### Stage 2.1 - Connect Arduino with relays and create a sort-of remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
-* use relay pack with Arduino
+* [use relay pack with Arduino](https://github.com/oferhaviv/Bed/raw/master/img/8realysBoard.jpg)
 * breadboard as remote control
 
 ##### Stage 2.2 - IR remote control using TV _cabels_ remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
