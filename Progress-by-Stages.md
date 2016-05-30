@@ -1,5 +1,5 @@
 ### Stage 1 - Hack the remote control 
-![Hacked](https://github.com/oferhaviv/Bed/raw/master/img/stage01.jpg)
+<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage01.jpg" alt="Hacked" size=150x>
 
 ### Stage 2 - Build Ardunio solution with remote control 
 ##### Stage 2.1 - Connect Arduino with relays and create a sort-of remote control
