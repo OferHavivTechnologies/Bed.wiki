@@ -1,13 +1,16 @@
 ### Stage 1 - Hack the remote control 
-<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage01.jpg" alt="Hacked" size=150x>
+<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage01.jpg" alt="Hacked" height="341" width="256">
 
 ### Stage 2 - Build Ardunio solution with remote control 
 ##### Stage 2.1 - Connect Arduino with relays and create a sort-of remote control
-First connections
-![breadboard](https://github.com/oferhaviv/Bed/raw/master/img/stage02.1_1.jpg)
 
-sort-off remote control
-![remote](https://github.com/oferhaviv/Bed/raw/master/img/stage02.1_2.jpg)
+_First connections_
+
+<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage02.1_1.jpg" alt="breadboard" height="341" width="256">
+
+_sort-off remote control_
+
+<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage02.1_2.jpg" alt="remote" height="341" width="256">
 ##### Stage 2.2 - IR remote control using TV _cabels_ remote control 
 Test the IR
 <video src="https://github.com/oferhaviv/Bed/raw/master/video/stage02.2_1.mp4" width="320" height="200" controls preload></video>
@@ -18,14 +21,17 @@ using IR on the bed
 ### Stage 3 - Transistors, 2 beds support and boxing
 
 ##### Stage 3.1 - Replace relays technology with transistors keeping the IR 
-![transistors](https://github.com/oferhaviv/Bed/raw/master/img/stage03.1_1.jpg)
+<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage03.1_1.jpg" alt="transistors" height="341" width="256">
 
 ##### Stage 3.2 - enable 2 beds support using relays model s
 
 ##### Stage 3.3 - box the project, build connectors to beds and to the IR receiver
 create baseline to the existing DIN5
-![DIN5](https://github.com/oferhaviv/Bed/raw/master/img/stage03.3_1.jpg)
+
+<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage03.3_1.jpg" alt="DIN5" height="341" width="256">
 
 ### Stage 4 - replace Arduino Uno with WeMos D1/ESP/... other WiFi technology
+**Blynk???**
+<img src="https://github.com/oferhaviv/Bed/raw/master/img/stage4_blynk_app.jpg" alt="DIN5" height="341" width="256">
 
 ### Stage 5 - attach accelerometer and switch (magnetic/reed/micro) 
