@@ -12,13 +12,13 @@ _sort-off remote control_
 
 <img src="https://github.com/oferhaviv/Bed/raw/master/img/stage02.1_2.jpg" alt="remote" height="341" width="256">
 ##### Stage 2.2 - IR remote control using TV _cabels_ remote control 
-Test the IR
+Test the IR (Video)
 
 [![Test the IR](https://github.com/oferhaviv/Bed/raw/master/img/stage02.2_1.mp4.jpg)](https://github.com/oferhaviv/Bed/raw/master/video/stage02.2_1.mp4)
 
-using IR on the bed
+using IR on the bed (Video)
 
-[![using IR on the bed](https://github.com/oferhaviv/Bed/raw/master/img/stage02.2_2.mp4.jpg)](https://github.com/oferhaviv/Bed/raw/master/video/stage02.2_2.mp4)
+[![using IR on the bed](https://github.com/oferhaviv/Bed/raw/master/img/stage02.2_2.mp4.JPG)](https://github.com/oferhaviv/Bed/raw/master/video/stage02.2_2.mp4)
 
 
 ### Stage 3 - Transistors, 2 beds support and boxing
@@ -26,7 +26,7 @@ using IR on the bed
 ##### Stage 3.1 - Replace relays technology with transistors keeping the IR 
 <img src="https://github.com/oferhaviv/Bed/raw/master/img/stage03.1_1.jpg" alt="transistors" height="341" width="256">
 
-##### Stage 3.2 - enable 2 beds support using relays model s
+##### Stage 3.2 - enable 2 beds support using relays model
 
 ##### Stage 3.3 - box the project, build connectors to beds and to the IR receiver
 create baseline to the existing DIN5
