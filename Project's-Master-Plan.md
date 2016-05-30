@@ -1,5 +1,3 @@
-# Master Plan
-
 ### Stage 1 - Hack the remote control ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
 * Learn electronics
 * Learn the bed and build this master plan
