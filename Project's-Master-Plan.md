@@ -11,7 +11,7 @@
 * use IR receiver using [IRLib.h](https://github.com/z3t0/Arduino-IRremote)
 * learn the remote control and arduino to work together and define buttons
 
-### Stage 3 - Transistors and boxing ![done]
+### Stage 3 - Transistors and boxing 
 ##### Stage 3.1 - Replace relays technology with transistors keeping the IR ![done](https://github.com/oferhaviv/Bed/raw/master/img/done%20green.png)
 * build NPN solution with breadboard see [Transistor learning Sample in 123D Circuit](https://123d.circuits.io/circuits/1652744-transistor-learning)
 * update the code
