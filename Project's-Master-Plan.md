@@ -16,7 +16,12 @@
 * build NPN solution with breadboard see [Transistor learning Sample in 123D Circuit](https://123d.circuits.io/circuits/1652744-transistor-learning)
 * update the code
 
-##### Stage 3.2 - enable 2 beds support using relays model <img src="https://github.com/oferhaviv/Bed/raw/master/img/Work-in-Progress.jpg" width="36">
+##### Stage 3.1.1 **New Parts arrived!!** <img src="https://github.com/oferhaviv/Bed/raw/master/img/Work-in-Progress.jpg" width="36">
+* replace DIN5 connections to DSUB (only F arrived waiting for M)
+* new Dev board replace the breadboard with home made shield
+* IR connection using 3.5 Jack
+
+##### Stage 3.2 - enable 2 beds support using relays model 
 * build board with DIN5 connector and switch based on relays
 
 ##### Stage 3.3 - box the project, build connectors to beds and to the IR receiver
